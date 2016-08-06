@@ -84,4 +84,4 @@ E para achar a solução certa para nossas dúvidas é necessário compartilhá-
 
 Esperamos que este e-book seja do seu agrado e lhe desejamos um excelente estudo dos verbos ingleses.
 
-Thank you and see you soon!
+_Thank you and see you soon!_
