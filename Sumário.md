@@ -1,7 +1,7 @@
-#Sumário
+# __Sumário__
 
-# Apresentação
-# Introdução
+# __Apresentação__
+# __Introdução__
 
 ## Noções preliminares
 
@@ -97,6 +97,6 @@
 * 3. Conjugação do verbo regular (to) take
 * 4. Tabela Resumo uso dos tempos verbais com exemplos
 
-## Livros consultados
+## __Livros consultados__
 
-## Bibliografia
+## __Bibliografia__
